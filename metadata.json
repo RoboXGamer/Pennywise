@@ -1,0 +1,8 @@
+{
+  "name": "PennyWise MVP",
+  "description": "A streamlined personal finance tracker focused on quick transaction logging and immediate financial clarity using Gemini-powered insights.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
